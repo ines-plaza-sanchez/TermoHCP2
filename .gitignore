@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Ejecutables
+jacobi_f
+jacobi_d
+jacobi_omp_f
+jacobi_omp_d
+compara
+
+# Resultados generados
+results/
+*.bin
+*.o
