@@ -12,3 +12,6 @@ compara
 results/
 *.bin
 *.o
+
+/jacobi_mpi_f
+/jacobi_mpi_d
